@@ -1,0 +1,13 @@
+# Tested with: numpy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1, xgboost 3.4.1,
+# rdkit 2026.09.3, matplotlib 3.11.2, shap 0.54.1 (Python 3.12).
+# Other versions work, but predictions can differ slightly in the last digits.
+numpy
+pandas
+scikit-learn
+xgboost
+rdkit
+matplotlib
+shap
+# optional, only for agent.py with an LLM:
+# anthropic
+# openai

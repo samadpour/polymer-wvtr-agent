@@ -1,0 +1,464 @@
+smiles_1,w_1,smiles_2,w_2,smiles_3,w_3,smiles_4,w_4,T_C,RH_pct,wvtr_g_mm_m2_day,origin,method,smiles_confidence,n_averaged,label,reference,notes
+*OCCCC*,0.5,*C(=O)Nc1ccc(Cc2ccc(NC(*)=O)cc2)cc1,0.5,,,,,38.5,90.0,2.2,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.3390/robotics8030060,
+*C(=O)c1ccc(C(=O)*)cc1,0.2,*Oc1ccc2cc(C(=O)*)ccc2c1,0.6,*Nc1ccc(O*)cc1,0.2,,,23.0,100.0,0.0034,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.88,*C(F)(F)C(F)(C(F)(F)(F))*,0.12,,,,,40.0,100.0,0.16,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.88,*C(F)(F)C(F)(C(F)(F)(F))*,0.12,,,,,23.0,90.0,0.00251995,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.4,*C(F)(F)C(F)(C(F)(F)(F))*,0.2,*C(F)(F)C*,0.4,,,20.0,85.0,0.173,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.4,*C(F)(F)C(F)(C(F)(F)(F))*,0.2,*C(F)(F)C*,0.4,,,40.0,85.0,0.738,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.4,*C(F)(F)C(F)(C(F)(F)(F))*,0.2,*C(F)(F)C*,0.4,,,80.0,85.0,13.7,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.55,*C(F)(F)C(F)(C(F)(F)(F))*,0.25,*CC*,0.2,,,20.0,85.0,0.117,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.55,*C(F)(F)C(F)(C(F)(F)(F))*,0.25,*CC*,0.2,,,40.0,85.0,0.256,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.55,*C(F)(F)C(F)(C(F)(F)(F))*,0.25,*CC*,0.2,,,80.0,85.0,3.68,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,0.806,*CC*,0.194,,,,,80.0,100.0,0.012,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,0.806,*CC*,0.194,,,,,70.0,100.0,0.008,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,0.806,*CC*,0.194,,,,,60.0,100.0,0.006,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,0.806,*CC*,0.194,,,,,50.0,100.0,0.004,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,0.806,*CC*,0.194,,,,,40.0,100.0,0.003,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,0.806,*CC*,0.194,,,,,30.0,100.0,0.002,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,0.806,*CC*,0.194,,,,,23.0,90.0,0.00506485,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(Cl)C(F)(F)*,1.0,,,,,,,38.0,90.0,0.0075,original curation (M. Samadpour),original,as in your file,1,PCTFE (Aclar),Water Vapor Transmission Rate - Poly Print,
+*C(F)(F)C(F)(Cl)*,1.0,,,,,,,37.8,100.0,0.01075,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,1.0,,,,,,,25.0,60.0,0.0008318333333333333,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,1.0,,,,,,,30.0,60.0,0.001525,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,1.0,,,,,,,40.0,75.0,0.004836,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,1.0,,,,,,,37.8,100.0,0.006229999999999999,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(Cl)*,1.0,,,,,,,23.0,90.0,0.00251995,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.78,*CC*,0.22,,,,,25.0,100.0,0.65,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.78,*CC*,0.22,,,,,38.0,90.0,0.3,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.78,*CC*,0.22,,,,,20.0,85.0,0.1,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.78,*CC*,0.22,,,,,23.0,85.0,0.11,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.78,*CC*,0.22,,,,,40.0,85.0,0.31,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.78,*CC*,0.22,,,,,80.0,85.0,2.69,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.78,*CC*,0.22,,,,,100.0,85.0,7.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.219,*C(F)(F)C(F)(F)*,0.781,,,,,38.0,90.0,0.1375,original curation (M. Samadpour),original,as in your file,1,ETFE,Chemours / DuPont Technical Datasheets,
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)(F))*,0.04,,,,,20.0,85.0,0.002,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)(F))*,0.04,,,,,40.0,85.0,0.102,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)(F))*,0.04,,,,,80.0,85.0,1.23,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)(F))*,0.04,,,,,23.0,90.0,0.02023445,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.995,*C(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)(F))*,0.005,,,,,20.0,85.0,0.0045,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.995,*C(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)(F))*,0.005,,,,,40.0,85.0,0.0174,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)C(F)(F)*,0.995,*C(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)(F))*,0.005,,,,,80.0,85.0,0.241,original curation (M. Samadpour),original,as in your file,1,,,
+*C(F)(F)c1ccc(C(F)(F)*)cc1,1.0,,,,,,,38.0,100.0,0.22,original curation (M. Samadpour),original,as in your file,1,,,
+*C(C*)C#N,0.25,*C/C=C\C*,0.2,*C(C*)c1ccccc1,0.55,,,23.0,50.0,2.833333333333333,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(*)C,0.68,*CC*,0.19,*CC(*)C,0.115,*C1CC2CC1C=C2*,0.015,25.0,25.0,0.23,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(*)C,0.68,*CC*,0.19,*CC(*)C,0.115,*C1CC2CC1C=C2*,0.015,25.0,75.0,0.81,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(*)C,0.425,*CC*,0.35,*CC(*)C,0.2,*C1CC2CC1C=C2*,0.025,25.0,25.0,0.16,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(*)C,0.425,*CC*,0.35,*CC(*)C,0.2,*C1CC2CC1C=C2*,0.025,25.0,75.0,0.23,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(*)C,0.285,*CC*,0.43,*CC(*)C,0.25,*C1CC2CC1C=C2*,0.035,25.0,25.0,0.49,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(*)C,0.285,*CC*,0.43,*CC(*)C,0.25,*C1CC2CC1C=C2*,0.035,25.0,75.0,0.23,original curation (M. Samadpour),original,as in your file,1,,,
+*C1CC2CC1C3CCC2C3*,1.0,,,,,,,40.0,90.0,0.1016666666666667,original curation (M. Samadpour),original,as in your file,1,,Downloads | Zeon Specialty Materials,
+*CC*,0.65,*C1C2CC(C1)C2*,0.35,,,,,23.0,85.0,0.023,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.5,*C1C2CC(C1)C2*,0.5,,,,,23.0,85.0,0.035,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.42,*C1C2CC(C1)C2*,0.58,,,,,23.0,85.0,0.03,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.35,*C1C2CC(C1)C2*,0.65,,,,,23.0,85.0,0.045,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.9,*CC(C)(C(=O)O)*,0.05,*CC(C)(C(=O)[O-])*,0.05,,,38.0,90.0,0.95,original curation (M. Samadpour),original,as in your file,1,,Na+,
+*CC*,0.895,*CC(C)(C(=O)O)*,0.05,*CC(C)(C(=O)[O-])*,0.055,,,38.0,90.0,0.63,original curation (M. Samadpour),original,as in your file,1,,Na+,
+*CC*,0.89,*CC(C)(C(=O)O)*,0.055,*CC(C)(C(=O)[O-])*,0.055,,,38.0,90.0,0.51,original curation (M. Samadpour),original,as in your file,1,,Na+,
+*CC*,0.895,*CC(C)(C(=O)O)*,0.06,*CC(C)(C(=O)[O-])*,0.045,,,38.0,90.0,0.47,original curation (M. Samadpour),original,as in your file,1,,Zn2+,
+*CC*,0.89,*CC(C)(C(=O)O)*,0.06,*CC(C)(C(=O)[O-])*,0.05,,,38.0,90.0,0.79,original curation (M. Samadpour),original,as in your file,1,,Zn2+,
+*CC*,0.88,*CC(C)(C(=O)O)*,0.06,*CC(C)(C(=O)[O-])*,0.06,,,38.0,90.0,0.63,original curation (M. Samadpour),original,as in your file,1,,Na+,
+*CC*,0.89,*CC(C)(C(=O)O)*,0.065,*CC(C)(C(=O)[O-])*,0.045,,,38.0,90.0,0.55,original curation (M. Samadpour),original,as in your file,1,,Zn2+,
+*CC*,0.87,*CC(C)(C(=O)O)*,0.065,*CC(C)(C(=O)[O-])*,0.065,,,38.0,90.0,0.63,original curation (M. Samadpour),original,as in your file,1,,Na+,
+*CC*,0.88,*CC(C)(C(=O)O)*,0.07,*CC(C)(C(=O)[O-])*,0.05,,,38.0,90.0,0.57,original curation (M. Samadpour),original,as in your file,1,,Zn2+,
+*CC*,0.87,*CC(C)(C(=O)O)*,0.075,*CC(C)(C(=O)[O-])*,0.055,,,38.0,90.0,0.55,original curation (M. Samadpour),original,as in your file,1,,Zn2+,
+*CC*,0.875,*CC(C)(C(=O)O)*,0.08,*CC(C)(C(=O)[O-])*,0.045,,,38.0,90.0,0.55,original curation (M. Samadpour),original,as in your file,1,,Zn2+,
+*CC(*)(C)C(=O)OC,1.0,,,,,,,38.0,90.0,1.3125,original curation (M. Samadpour),original,as in your file,1,PMMA,Polymer Handbook (Brandrup & Immergut),
+*CC(C)(C(=O)OC)*,1.0,,,,,,,25.0,75.0,1.7,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(c1ccccc1)*,0.3,*CC(C)(C)*,0.7,,,,,38.0,90.0,0.24,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.1038/s41528-026-00545-5,
+*C(c1ccccc1)C*,0.3,*CC(C)(C)*,0.7,,,,,38.5,90.0,0.24,original curation (M. Samadpour),original,as in your file,1,SIBSTAR 103T,https://doi.org/10.3390/robotics8030060,
+*CCCCCC(=O)N*,0.94,*CC(Cl)(Cl)*,0.06,,,,,38.0,100.0,0.31125,original curation (M. Samadpour),original,as in your file,1,,,
+*OC1C(O)C(CO)OC(O*)C1O,0.82,OCC(O)CO,0.1,*CC(Cl)(Cl)*,0.08,,,38.0,90.0,0.24,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCC(=O)N*,0.9,*CC(Cl)(Cl)*,0.1,,,,,38.0,100.0,0.18675,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.12,*CC*.*CC(OC(=O)C)*,0.38,*CC*,0.5,,,38.0,90.0,0.06,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.15,*CC*.*CC(OC(=O)C)*,0.85,,,,,38.0,90.0,0.133,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.8,*CC(Cl)*,0.2,,,,,38.0,90.0,0.4762000000000001,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.82,*CC(Cl)*,0.18,,,,,38.0,90.0,0.17,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.83,*CC(Cl)*,0.17,,,,,38.0,90.0,0.133,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.84,*CC(Cl)*,0.16,,,,,38.0,90.0,0.133,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.85,*CC(C(=O)OC)*,0.15,,,,,38.0,90.0,0.167,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.85,*CC(Cl)*,0.15,,,,,38.0,90.0,0.1173333333333333,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.88,*CC(C(=O)OC)*,0.12,,,,,38.0,90.0,0.025,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.89,*CC(Cl)*,0.11,,,,,38.0,90.0,0.06,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.9,*CC(C(=O)OC)*,0.1,,,,,38.0,90.0,0.1095,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.91,*CC(C(=O)OC)*,0.09,,,,,38.0,90.0,0.06,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)(Cl)*,0.92,*CC(C(=O)OC)*,0.08,,,,,38.0,90.0,0.025,original curation (M. Samadpour),original,as in your file,1,,,
+*C(Cl)(Cl)C*,1.0,,,,,,,38.0,90.0,0.02125,original curation (M. Samadpour),original,as in your file,1,PVDC (Saran),Water Vapor Transmission Rate - Poly Print,
+*CC(F)(F)*,1.0,,,,,,,38.0,90.0,0.04,original curation (M. Samadpour),original,as in your file,1,PVDF,Fluoropolymers Handbook / MOCON Data,
+*CC(F)(F)*,1.0,,,,,,,23.0,90.0,0.00506485,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(F)(F)*,1.0,,,,,,,60.0,100.0,2.5,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(F)(F)*,1.0,,,,,,,70.0,100.0,5.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(F)(F)*,1.0,,,,,,,80.0,100.0,8.5,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(F)(F)*,1.0,,,,,,,90.0,100.0,17.0,original curation (M. Samadpour),original,as in your file,1,,,
+*C(C*)C#N,0.25,*CC(C=C)*,0.17,*C(C*)c1ccccc1,0.58,,,24.0,90.0,5.015000000000001,original curation (M. Samadpour),original,as in your file,1,,,
+*C(C*)c1ccccc1,0.55,*C(C*)C#N,0.27,*CC(*)C(=O)OCCCC,0.18,,,23.0,50.0,3.166666666666667,original curation (M. Samadpour),original,as in your file,1,,,
+*C(C*)c1ccccc1,0.7,*C(C*)C#N,0.3,,,,,23.0,50.0,2.25,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C#N)*,0.7,*CC(C(=O)OC)*,0.3,,,,,38.0,90.0,3.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C#N)*,0.74,*CC(C(=O)OC)*,0.26,,,,,38.0,90.0,2.5,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C#N)*,0.75,*CC(C(=O)OC)*,0.25,,,,,38.0,90.0,2.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C#N)*,1.0,,,,,,,38.0,50.0,0.35,original curation (M. Samadpour),original,as in your file,1,PAN (dry),Wiley Polymer Permeability Handbook,
+*CC(C)*,1.0,,,,,,,38.0,90.0,0.19,original curation (M. Samadpour),original,as in your file,1,BOPP,Water Vapor Transmission Rate - Poly Print,
+*CC(C)*,1.0,,,,,,,23.0,35.0,0.03,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)*,1.0,,,,,,,23.0,40.0,0.0375,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)*,1.0,,,,,,,23.0,50.0,0.045,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)*,1.0,,,,,,,23.0,65.0,0.0525,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)*,1.0,,,,,,,23.0,80.0,0.0675,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)*,1.0,,,,,,,23.0,90.0,0.075,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)*,1.0,,,,,,,10.0,50.0,0.015,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)*,1.0,,,,,,,20.0,50.0,0.03,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)*,1.0,,,,,,,30.0,50.0,0.075,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)*,1.0,,,,,,,35.0,50.0,0.105,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)*,1.0,,,,,,,40.0,50.0,0.165,original curation (M. Samadpour),original,as in your file,1,,,
+*C(C*)c1ccccc1,0.9,*CC(C=C)*,0.1,,,,,23.0,50.0,1.3,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(CC(C)C)*,1.0,,,,,,,38.0,100.0,5.468999999999999,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.93,*CC(CC)*,0.07,,,,,24.0,100.0,0.49,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(c1ccccc1)*,0.3,*CC*,0.35,*CC(CC)*,0.35,,,38.0,90.0,5.0,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.1038/s41528-026-00545-5,
+*C(c1ccccc1)C*,0.3,*CC(CC)*,0.7,,,,,38.5,90.0,47.0,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.3390/robotics8030060,
+*CC*,0.93,*CC(CCCCCC)*,0.07,,,,,38.0,90.0,0.43434,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)*,1.0,,,,,,,38.0,90.0,0.95,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(Cl)*,1.0,,,,,,,38.5,90.0,1.18,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.3390/robotics8030060,
+*CC(F)*,1.0,,,,,,,23.0,90.0,0.01768955,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCC(=O)N*,0.85,*CC*.*CC(O)*,0.15,,,,,38.0,100.0,5.25,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.44,*CC(O)*,0.56,,,,,40.0,95.0,5.55,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.37,*CC(O)*,0.63,,,,,40.0,90.0,0.6,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.333,*CC(O)*,0.667,,,,,40.0,90.0,0.7,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.32,*CC(O)*,0.68,,,,,40.0,95.0,13.5,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.29,*CC(O)*,0.71,,,,,40.0,95.0,16.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.281,*CC(O)*,0.719,,,,,40.0,90.0,0.8,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.245,*CC(O)*,0.755,,,,,38.0,25.0,0.06875,original curation (M. Samadpour),original,as in your file,1,EVOH,Water Vapor Transmission Rate - Poly Print,
+*CC*,0.245,*CC(O)*,0.755,,,,,38.0,90.0,1.825,original curation (M. Samadpour),original,as in your file,1,EVOH,Water Vapor Transmission Rate - Poly Print,
+*CC*,0.231,*CC(O)*,0.769,,,,,40.0,90.0,1.7,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.191,*CC(O)*,0.809,,,,,40.0,90.0,3.2,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(O)*,0.99,*CC(OC(=O)C)*,0.01,,,,,23.0,70.0,0.0375,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(O)*,0.99,*CC(OC(=O)C)*,0.01,,,,,23.0,75.0,0.075,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(O)*,0.99,*CC(OC(=O)C)*,0.01,,,,,23.0,80.0,0.12,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(O)*,0.99,*CC(OC(=O)C)*,0.01,,,,,23.0,90.0,0.39,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(O)*,0.99,*CC(OC(=O)C)*,0.01,,,,,10.0,50.0,0.0015,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(O)*,0.99,*CC(OC(=O)C)*,0.01,,,,,20.0,50.0,0.00375,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(O)*,0.99,*CC(OC(=O)C)*,0.01,,,,,30.0,50.0,0.0105,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(O)*,0.99,*CC(OC(=O)C)*,0.01,,,,,40.0,50.0,0.02625,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.911,*CC(OC(=O)C)*,0.089,,,,,23.0,50.0,0.93,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.907,*CC(OC(=O)C)*,0.093,,,,,23.0,50.0,0.74,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.88,*CC(OC(=O)C)*,0.12,,,,,23.0,50.0,1.12,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.85,*CC(OC(=O)C)*,0.15,,,,,23.0,50.0,1.6,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,0.82,*CC(OC(=O)C)*,0.18,,,,,23.0,50.0,1.86,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(*)(c1ccccc1),1.0,,,,,,,38.0,90.0,3.125,original curation (M. Samadpour),original,as in your file,1,PS,Water Vapor Transmission Rate - Poly Print,
+*CC(*)c1ccccc1,1.0,,,,,,,24.0,90.0,2.35,original curation (M. Samadpour),original,as in your file,1,,PERMEABILITY PROPERTIES OF PLASTICS AND ELASTOMERS,
+*C(C*)c1ccccc1,1.0,,,,,,,23.0,50.0,1.2,original curation (M. Samadpour),original,as in your file,1,,,
+*C(C*)c1ccccc1,1.0,,,,,,,24.0,100.0,3.5,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)OC(=O)*,0.82,*CC(CC)OC(=O)*,0.18,,,,,25.0,100.0,0.975,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)OC(=O)*,0.82,*CC(CC)OC(=O)*,0.18,,,,,49.0,100.0,9.1875,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)OC(=O)*,0.88,*CC(CC)OC(=O)*,0.12,,,,,25.0,100.0,0.7875,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)OC(=O)*,0.88,*CC(CC)OC(=O)*,0.12,,,,,49.0,100.0,7.65,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)OC(=O)*,0.94,*CC(CC)OC(=O)*,0.06,,,,,25.0,100.0,0.4875,original curation (M. Samadpour),original,as in your file,1,,"Journal of Environmental Polymer Degradation, Vol. 5, No. 2, 1997",
+*CC(C)OC(=O)*,0.94,*CC(CC)OC(=O)*,0.06,,,,,49.0,100.0,4.65,original curation (M. Samadpour),original,as in your file,1,,,
+*CC(C)OC(=O)*,1.0,,,,,,,38.0,90.0,0.5,original curation (M. Samadpour),original,as in your file,1,PHA / PHB,Industrial & Engineering Chemistry Research,
+*CC(O)COc1ccc(C(C)(C)c2ccc(OCC(O)C*)cc2)cc1,1.0,,,,,,,38.5,90.0,0.8,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.3390/robotics8030060,
+*CC*,1.0,,,,,,,23.0,50.0,0.2052,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,1.0,,,,,,,23.0,50.0,0.1292,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,1.0,,,,,,,23.0,50.0,0.0988,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,1.0,,,,,,,23.0,50.0,0.1064,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,1.0,,,,,,,23.0,50.0,0.2356,original curation (M. Samadpour),original,as in your file,1,,,
+*CC*,1.0,,,,,,,38.5,90.0,0.31,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.3390/robotics8030060,
+*OCCCCOC(=O)CCCC(=O)*,0.6,*CCCCCC(=O)N*,0.4,,,,,25.0,100.0,25.5,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)CCCC(=O)*,0.6,*CCCCCC(=O)N*,0.4,,,,,49.0,100.0,115.125,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCC(=O)N*,1.0,,,,,,,23.0,85.0,1.0625,original curation (M. Samadpour),original,as in your file,1,PA 6,Water Vapor Transmission Rate - Poly Print,
+*CCCCCC(=O)NC*,0.2,*CCO*,0.8,,,,,38.0,90.0,45.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCC(=O)NC*,0.3,*CCO*,0.7,,,,,38.0,90.0,68.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCC(=O)NC*,0.45,*CCO*,0.55,,,,,38.0,90.0,107.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCC(=O)O*,1.0,,,,,,,38.0,90.0,2.5,original curation (M. Samadpour),original,as in your file,1,PCL,Biomaterials / Packaging Technology,
+*CCCCCC(=O)O*,1.0,,,,,,,25.0,100.0,6.6375,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCC(=O)O*,1.0,,,,,,,49.0,100.0,43.875,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCCCCCCCC(=O)NC*,0.2,*CCCCO*,0.8,,,,,38.0,100.0,89.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCCCCCCCC(=O)NC*,0.3,*CCCCO*,0.7,,,,,38.0,100.0,67.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCCCCCCCC(=O)NC*,0.35,*CCO*,0.65,,,,,38.0,90.0,82.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCCCCCCCC(=O)NC*,0.45,*CCCCO*,0.55,,,,,38.0,100.0,38.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCCCCCCCC(=O)NC*,0.6,*CCCCO*,0.4,,,,,38.0,100.0,34.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCCCCCCCC(=O)NC*,0.75,*CCCCO*,0.25,,,,,38.0,100.0,31.0,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.26,*CCOCCOCCO*,0.64,*CCCCO*,0.1,,,23.0,50.0,8.75,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.35,*CCOCCOCCO*,0.45,*CCCCO*,0.2,,,23.0,50.0,12.5,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.32,*CCOCCOCCO*,0.48,*CCCCO*,0.2,,,23.0,50.0,6.25,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.38,*CCOCCOCCO*,0.47,*CCCCO*,0.15,,,23.0,50.0,13.75,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.22,*CCOCCOCCO*,0.68,*CCCCO*,0.1,,,23.0,50.0,9.5,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.28,*CCOCCOCCO*,0.52,*CCCCO*,0.2,,,23.0,50.0,16.25,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCOC(=O)c1ccc(C(=O)O*)cc1,0.75,*CCCCO*,0.25,,,,,23.0,50.0,1.8542,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCOC(=O)c1ccc(C(=O)O*)cc1,0.55,*CCCCO*,0.45,,,,,23.0,50.0,6.9342,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.42,*CCCCO*,0.58,,,,,23.0,93.0,12.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCOC(=O)c1ccc(C(=O)O*)cc1,0.38,*CCCCO*,0.62,,,,,23.0,50.0,15.9004,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.37,*CCCCO*,0.63,,,,,23.0,93.0,15.0,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCC*,0.65,*OCCCCOC(=O)Nc1ccc(Cc2ccc(NC(=O)O*)cc2)cc1,0.35,,,,,23.0,50.0,0.1,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.32,*CCCCO*,0.68,,,,,23.0,93.0,17.0,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.28,*CCCCO*,0.72,,,,,23.0,93.0,21.0,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCOC(=O)c1ccc(C(=O)O*)cc1,1.0,,,,,,,23.0,50.0,2.5,original curation (M. Samadpour),original,as in your file,1,,,
+*CO*,0.98,*CCO*,0.02,,,,,23.0,85.0,96.0,original curation (M. Samadpour),original,as in your file,1,,,
+*OCC(CCl)O*,0.65,*CCO*,0.35,,,,,38.0,90.0,42.95,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCOC(=O)c1ccc(cc1)C(=O)*,1.0,,,,,,,38.0,90.0,0.42,original curation (M. Samadpour),original,as in your file,1,BOPET (Mylar),Water Vapor Transmission Rate - Poly Print,
+*OCC1CCC(COC(=O)c2ccc(C(=O)*)cc2)CC1,0.62,*CCOC(=O)c1ccc(C(=O)O*)cc1,0.38,,,,,37.8,90.0,1.75,original curation (M. Samadpour),original,as in your file,1,,,
+*CCOC(=O)c1ccc(C(=O)O*)cc1,1.0,,,,,,,38.0,90.0,0.5186299999999999,original curation (M. Samadpour),original,as in your file,1,,,
+*CCOC(=O)c1ccc(C(=O)O*)cc1,1.0,,,,,,,23.0,50.0,0.096,original curation (M. Samadpour),original,as in your file,1,,,
+*CCOC(=O)c1ccc(C(=O)O*)cc1,1.0,,,,,,,38.0,90.0,0.24,original curation (M. Samadpour),original,as in your file,1,,,
+*CCOC(=O)c1ccc2cc(C(=O)O*)ccc2c1,1.0,,,,,,,40.0,90.0,4.2,original curation (M. Samadpour),original,as in your file,1,,,
+*CCc1ccc(CC*)c(Cl)c1,1.0,,,,,,,38.5,90.0,0.08,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.3390/robotics8030060,
+*Cc1c(Cl)cc(C*)c(Cl)c1,1.0,,,,,,,37.0,90.0,0.09,original curation (M. Samadpour),original,as in your file,1,,,
+*Cc1ccc(C*)c(Cl)c1,1.0,,,,,,,37.0,90.0,0.0675,original curation (M. Samadpour),original,as in your file,1,,,
+*Cc1ccc(C*)c(Cl)c1,1.0,,,,,,,21.0,33.0,0.0176,original curation (M. Samadpour),original,as in your file,1,,Â 10.3390/mi9090422,
+*Cc1ccc(C*)c(Cl)c1,1.0,,,,,,,36.0,75.0,0.0596,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.1038/s41528-026-00545-5,
+*Cc1ccc(C*)cc1,1.0,,,,,,,37.0,90.0,0.59,original curation (M. Samadpour),original,as in your file,1,,,
+*Cc1ccc2c(c1)C(=O)N(c3cccc(c3)N4C(=O)c5ccc(Oc6ccc(cc6)C(C)(C)c7ccc(Oc8ccc9c(c8)C(=O)N*C9=O)cc7)cc5C4=O)C2=O,1.0,,,,,,,38.0,90.0,2.3,original curation (M. Samadpour),original,as in your file,1,,,
+*N1C(=O)c2ccc(Oc3ccc(C(C)(C)c4ccc(Oc5ccc6c(c5)C(=O)N(*)C6=O)cc4)cc3)cc2C1=O,1.0,,,,,,,25.0,100.0,3.0,original curation (M. Samadpour),original,as in your file,1,,,
+*c1ccc(Oc2ccc(N3C(=O)c4ccc(-c5ccc6c(c5)C(=O)N(*)C6=O)cc4C3=O)cc2)cc1,1.0,,,,,,,38.5,90.0,0.56,original curation (M. Samadpour),original,as in your file,1,"PI, Upilex R",https://doi.org/10.3390/robotics8030060,
+*NCCCCCC(=O)*,0.4,*NCCCCCCCCCCC(=O)*,0.6,,,,,23.0,85.0,0.8,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCC(=O)*,0.5,*NCCCCCCCCCCC(=O)*,0.5,,,,,23.0,85.0,0.8,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCC(=O)*,0.7,*NCCCCCCCCCCC(=O)*,0.3,,,,,23.0,85.0,0.8,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCC(=O)*,0.8,*NCCCCCCCCCCC(=O)*,0.2,,,,,23.0,85.0,0.9,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCC(=O)*,0.8,*NCCCCCCNC(=O)CCCCCCC(=O)*,0.2,,,,,23.0,85.0,0.85,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCC(=O)*,0.85,*NCCCCCCNC(=O)CCCC(=O)*,0.15,,,,,23.0,85.0,1.65,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCC(=O)*,0.85,*NCCCCCCNC(=O)CCCC(=O)*,0.15,,,,,23.0,90.0,8.7,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCC(=O)*,1.0,,,,,,,23.0,50.0,0.24,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCC(=O)*,1.0,,,,,,,40.0,90.0,3.3,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCC(=O)*,1.0,,,,,,,23.0,85.0,0.9375,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCCCCCCC(=O)*,1.0,,,,,,,40.0,90.0,1.25,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCCCCCCC(=O)*,1.0,,,,,,,23.0,85.0,0.4,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCCNC(=O)CCCC(=O)*,1.0,,,,,,,23.0,67.0,1.47,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCCNC(=O)c1cccc(C(=O)*)c1,0.67,*NCCCCCCNC(=O)c1ccc(C(=O)*)cc1,0.33,,,,,23.0,85.0,0.35,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCCNC(=O)c1cccc(C(=O)*)c1,0.67,*NCCCCCCNC(=O)c1ccc(C(=O)*)cc1,0.33,,,,,37.8,90.0,0.47,original curation (M. Samadpour),original,as in your file,1,,,
+*NCCCCCCNC(=O)c1cccc(C(=O)*)c1,0.67,*NCCCCCCNC(=O)c1ccc(C(=O)*)cc1,0.33,,,,,40.0,90.0,0.55,original curation (M. Samadpour),original,as in your file,1,,,
+*c1ccc(Oc2ccc(N3C(=O)c4cc5c(cc4C3=O)C(=O)N(*)C5=O)cc2)cc1,1.0,,,,,,,23.0,50.0,1.35,original curation (M. Samadpour),original,as in your file,1,,,
+*C(C)C(=O)O*,1.0,,,,,,,38.0,90.0,1.0625,original curation (M. Samadpour),original,as in your file,1,PLA,Polymer Testing / ASTM F1249,
+*C(C)C(=O)O*,1.0,,,,,,,25.0,100.0,4.7625,original curation (M. Samadpour),original,as in your file,1,,,
+*C(C)C(=O)O*,1.0,,,,,,,49.0,100.0,26.86875,original curation (M. Samadpour),original,as in your file,1,,,
+*OC(=O)Oc1ccc(C(C)(C)c2ccc(O*)cc2)cc1,1.0,,,,,,,40.0,90.0,4.28,original curation (M. Samadpour),original,as in your file,1,,,
+*OC(=O)Oc1ccc(C(C)(C)c2ccc(O*)cc2)cc1,1.0,,,,,,,50.0,50.0,3.785,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)c1ccc(cc1)C(=O)*,1.0,,,,,,,40.0,90.0,0.95,original curation (M. Samadpour),original,as in your file,1,,,
+*OC1C(OC(=O)C)C(OC(=O)C)C(OC1COC(=O)C)*,0.1,*OC1C(OC(=O)CC)C(OC(=O)CC)C(OC1COC(=O)CC)*,0.9,,,,,25.0,100.0,63.75,original curation (M. Samadpour),original,as in your file,1,,,
+*OC1C(OC(=O)C)C(OC(=O)C)C(OC1COC(=O)C)*,0.1,*OC1C(OC(=O)CC)C(OC(=O)CC)C(OC1COC(=O)CC)*,0.9,,,,,49.0,100.0,195.0,original curation (M. Samadpour),original,as in your file,1,,,
+*OC1C(OC(=O)C)C(OC(=O)C)C(OC1COC(=O)C)*,1.0,,,,,,,25.0,100.0,109.5,original curation (M. Samadpour),original,as in your file,1,,,
+*OC1C(OC(=O)C)C(OC(=O)C)C(OC1COC(=O)C)*,1.0,,,,,,,49.0,100.0,296.25,original curation (M. Samadpour),original,as in your file,1,,,
+*OC1C(O)C(CO)OC(O*)C1O,0.86,OCC(O)CO,0.1,*OC1C(O[N+](=O)[O-])C(CO[N+](=O)[O-])OC(O*)C1O[N+](=O)[O-],0.04,,,38.0,90.0,4.2165,original curation (M. Samadpour),original,as in your file,1,,,
+*C(=O)CO*,1.0,,,,,,,40.0,90.0,0.2,original curation (M. Samadpour),original,as in your file,1,,,
+*OCC(CCl)O*,1.0,,,,,,,38.0,90.0,7.75,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)CCC(=O)*,0.8,*OCCCCOC(=O)CCCC(=O)*,0.2,,,,,25.0,100.0,12.375,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)CCC(=O)*,0.8,*OCCCCOC(=O)CCCC(=O)*,0.2,,,,,49.0,100.0,90.75,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)CCC(=O)*,1.0,,,,,,,38.0,90.0,0.875,original curation (M. Samadpour),original,as in your file,1,PBS,Polymer Degradation and Stability,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.4,*OCCCCOC(=O)CCCC(=O)O*,0.6,,,,,23.0,93.0,8.0,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.3,*OCCCCOC(=O)CCCC(=O)O*,0.7,,,,,23.0,93.0,15.0,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)NC1=CC=C(CC2=CC=C(NC(=O)O)C=C2)C=C1*,0.26,*OCCCCOC(=O)CCCC(=O)O*,0.74,,,,,23.0,93.0,18.0,original curation (M. Samadpour),original,as in your file,1,,,
+*OCCCCOC(=O)Nc1ccc(Cc2ccc(NC(=O)O*)cc2)cc1,0.3,*OCCCCOC(=O)CCCCC(=O)*,0.7,,,,,23.0,50.0,7.0,original curation (M. Samadpour),original,as in your file,1,,,
+*O[Si](C)(C)*,1.0,,,,,,,36.0,80.0,52.88,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.1038/s41528-026-00545-5,
+*Oc1ccc(C(*)=O)cc1,0.671,*Oc1ccc2cc(C(*)=O)ccc2c1,0.329,,,,,38.5,90.0,0.05,original curation (M. Samadpour),original,as in your file,1,,https://doi.org/10.3390/robotics8030060,
+*Oc1ccc(C(=O)*)cc1,0.73,*Oc1ccc2cc(C(=O)*)ccc2c1,0.27,,,,,23.0,100.0,0.008700000000000001,original curation (M. Samadpour),original,as in your file,1,,,
+*Oc1ccc(C(C)(C)c2ccc(Oc3ccc(S(=O)(=O)c4ccc(*)cc4)cc3)cc2)cc1,1.0,,,,,,,38.0,90.0,7.1,original curation (M. Samadpour),original,as in your file,1,,,
+*Oc1ccc(C(C)(C)c2ccc(Oc3ccc(S(=O)(=O)c4ccc(*)cc4)cc3)cc2)cc1,1.0,,,,,,,71.0,100.0,27.2,original curation (M. Samadpour),original,as in your file,1,,,
+*Oc1ccc(C(C)(C)c2ccc(Oc3ccc4C(=O)N(c5ccc(*)cc5)C(=O)c4c3)cc2)cc1,1.0,,,,,,,35.0,90.0,3.1,original curation (M. Samadpour),original,as in your file,1,,,
+*Oc1ccc(Oc2ccc(C(=O)c3ccc(*)cc3)cc2)cc1,1.0,,,,,,,30.5,87.5,0.5,original curation (M. Samadpour),original,as in your file,1,,,
+*Oc1ccc(S(=O)(=O)c2ccc(*)cc2)cc1,1.0,,,,,,,38.0,90.0,2.375,original curation (M. Samadpour),original,as in your file,1,PES,Journal of Membrane Science,
+*Sc1ccc(*)cc1,1.0,,,,,,,30.5,90.0,0.17,original curation (M. Samadpour),original,as in your file,1,PPS,High Performance Polymers Data Handbook,
+*c1ccc(Cc2ccc(N3C(=O)C(=O)N(*)C3=O)cc2)cc1,1.0,,,,,,,38.0,90.0,1.5,original curation (M. Samadpour),original,as in your file,1,PPA,Journal of Applied Polymer Science,
+*N1C(=O)c2ccc(-c3ccc4C(=O)N(c5ccc(*)cc5)C(=O)c4c3)cc2C1=O,1.0,,,,,,,38.0,90.0,0.04,original curation (M. Samadpour),original,as in your file,1,,,
+*c1ccc(Oc2ccc(N3C(=O)c4cc5c(cc4C3=O)C(=O)N(*)C5=O)cc2)cc1,1.0,,,,,,,23.0,85.0,2.0,original curation (M. Samadpour),original,as in your file,1,PI (Kapton),Water Vapor Transmission Rate - Poly Print,
+*N1C(=O)c2ccc(-c3ccc4C(=O)N(c5ccc(Oc6ccc(*)cc6)cc5)C(=O)c4c3)cc2C1=O,1.0,,,,,,,38.0,90.0,0.56,original curation (M. Samadpour),original,as in your file,1,,,
+*CCCCCC(=O)O*,0.02,*OC1C(CO)OC(*)C(O)C1O,0.58,OCC(O)CO,0.4,,,20.0,100.0,233.9000000000001,McKeen 2017 (extracted),low_confidence,medium,1,PCL/starch/glycerol 2/58/40,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 13.13",<Flags(allows_duplicate_labels=True)>
+*CC*,0.925,*CC(*)OC(C)=O,0.075,,,,,38.0,90.0,0.74,McKeen 2017 (extracted),assumed_conditions,high,2,Elvax 3120 (7.5% VA); Elvax 3121 A (7.5% VA),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.41",<Flags(allows_duplicate_labels=True)>
+*CC*,0.89,*CC(*)(C)C(=O)O,0.11,,,,,38.0,90.0,0.6054969070393692,McKeen 2017 (extracted),assumed_conditions,low,12,Surlyn 1601 (Na); Surlyn 1603 (Na); Surlyn 1650 (Zn); Surlyn 1652 (Zn); Surlyn 1702 (Zn); Surlyn 1705 (Zn); Surlyn 1707 (Na); Surlyn F1605 (Na); Surlyn F1706 (Zn); Surlyn F1801 (Zn); Surlyn F1855 (Zn),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.90, Table 9.91",<Flags(allows_duplicate_labels=True)>
+*CC*,0.88,*CC(*)CCCCCC,0.12,,,,,23.0,50.0,0.6604939802927349,McKeen 2017 (extracted),use,low,3,Attane 4201 0.02mm; Attane 4201 0.05mm; Attane 4202 0.02mm,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.3",<Flags(allows_duplicate_labels=True)>
+*CC*,0.88,*CC(*)OC(C)=O,0.12,,,,,38.0,90.0,1.119310034893146,McKeen 2017 (extracted),assumed_conditions,high,5,Elvax 3130 (12% VA); Elvax 3130 SB (12% VA); Elvax 3130 SBZ (12% VA); Elvax 3135 SB (12% VA); Elvax 3135 X (12% VA),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.41",<Flags(allows_duplicate_labels=True)>
+*CC*,0.85,*CC(*)OC(C)=O,0.15,,,,,38.0,90.0,1.6,McKeen 2017 (extracted),assumed_conditions,high,1,Elvax 3150 (15% VA),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.41",<Flags(allows_duplicate_labels=True)>
+*CCCCCC(=O)O*,0.1,*OC1C(CO)OC(*)C(O)C1O,0.54,OCC(O)CO,0.36,,,20.0,100.0,342.9647234046091,McKeen 2017 (extracted),low_confidence,medium,2,PCL/starch/glycerol 10/54/36,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 13.13",<Flags(allows_duplicate_labels=True)>
+*CC(*)c1ccccc1,0.75,*CC(*)C#N,0.25,,,,,23.0,85.0,2.25,McKeen 2017 (extracted),use,medium,2,Luran 358N; Luran 378P,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 5.10",<Flags(allows_duplicate_labels=True)>
+*CC(*)c1ccccc1,0.5,*CC(*)C#N,0.2,*CC(*)C(=O)OCCCC,0.3,,,23.0,85.0,3.158179798828189,McKeen 2017 (extracted),use,low,3,Luran S 757 R; Luran S 776 S; Luran S 797 S,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 5.8",<Flags(allows_duplicate_labels=True)>
+*CC(*)C#N,0.2,*CC=CC*,0.2,*CC(*)c1ccccc1,0.6,,,23.0,85.0,2.827242587152254,McKeen 2017 (extracted),use,low,3,Terluran 887 M; Terluran 967 K; Terluran 997 VE,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 5.16",<Flags(allows_duplicate_labels=True)>
+*CC(*)C#N,0.2,*CC=CC*,0.2,*CC(*)c1ccccc1,0.6,,,24.0,90.0,4.724400000000001,McKeen 2017 (extracted),use,low,1,Cycolac ABS,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 5.12",<Flags(allows_duplicate_labels=True)>
+*CCCCCC(=O)O*,0.2,*OC1C(CO)OC(*)C(O)C1O,0.48,OCC(O)CO,0.32,,,20.0,100.0,103.2874433317041,McKeen 2017 (extracted),low_confidence,medium,2,PCL/starch/glycerol 20/48/32,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 13.13",<Flags(allows_duplicate_labels=True)>
+*CCCCCC(=O)O*,0.3,*OC1C(CO)OC(*)C(O)C1O,0.42,OCC(O)CO,0.28,,,20.0,100.0,68.545632820428,McKeen 2017 (extracted),low_confidence,medium,3,PCL/starch/glycerol 30/42/28,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 13.13",<Flags(allows_duplicate_labels=True)>
+*NCCCCCCCCCCCC(*)=O,0.45,*OCC*,0.55,,,,,38.0,50.0,250.3298211196791,McKeen 2017 (extracted),use,low,13,Pebax MV1041; Pebax MV1074; Pebax MV3000; Pebax MV6100; Pebax MX1205,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 10.17",<Flags(allows_duplicate_labels=True)>
+*NCCCCCCCCCCCC(*)=O,0.45,*OCC*,0.55,,,,,38.0,90.0,70.77763380291098,McKeen 2017 (extracted),use,low,12,Pebax MV1041; Pebax MV1074; Pebax MV3000; Pebax MX1205,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 10.18",<Flags(allows_duplicate_labels=True)>
+*Oc1ccc(cc1)C(*)=O,0.656,*Oc1ccc2cc(ccc2c1)C(*)=O,0.344,,,,,23.0,100.0,0.006737191537625884,McKeen 2017 (extracted),use,medium,5,Vectra A950; Vectra B950; Vectra L950; Vectra LKX1107; Vectra RD802,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 6.24",<Flags(allows_duplicate_labels=True)>
+*Oc1ccc(cc1)C(*)=O,0.656,*Oc1ccc2cc(ccc2c1)C(*)=O,0.344,,,,,38.0,85.0,0.009643641117337313,McKeen 2017 (extracted),use,medium,4,Vectran V100P; Vectran V200P; Vectran V300P; Vectran V400P,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 6.25",<Flags(allows_duplicate_labels=True)>
+*OCCCCOC(=O)Nc1ccc(cc1)Cc1ccc(cc1)NC(*)=O,0.35,*OCCCC*,0.65,,,,,23.0,50.0,4.500000000000001,McKeen 2017 (extracted),digitized,low,1,Texin 285 (0.1 mm),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 10.3",<Flags(allows_duplicate_labels=True)>
+*OCCCCOC(=O)Nc1ccc(cc1)Cc1ccc(cc1)NC(*)=O,0.35,*OCCCC*,0.65,,,,,23.0,100.0,7.0,McKeen 2017 (extracted),digitized,low,1,Texin 285 (0.1 mm),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 10.3",<Flags(allows_duplicate_labels=True)>
+*OCCCCOC(=O)Nc1ccc(cc1)Cc1ccc(cc1)NC(*)=O,0.35,*OCCCC*,0.65,,,,,70.0,100.0,90.00000000000003,McKeen 2017 (extracted),digitized,low,1,Texin 285 (0.1 mm),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 10.3",<Flags(allows_duplicate_labels=True)>
+*CC*,0.333,*CC(*)O,0.667,,,,,40.0,95.0,0.5549999999999999,McKeen 2017 (extracted),use,high,1,Soarnol 44 mol%,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.72",<Flags(allows_duplicate_labels=True)>
+*CC(*)C,0.6,*CC*,0.4,,,,,25.0,25.0,0.2622293506738861,McKeen 2017 (extracted),use,low,3,Santoprene 201-73; Santoprene 201-87; Santoprene 203-50,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 10.9",<Flags(allows_duplicate_labels=True)>
+*CC(*)C,0.6,*CC*,0.4,,,,,25.0,75.0,0.3499292373949409,McKeen 2017 (extracted),use,low,3,Santoprene 201-73; Santoprene 201-87; Santoprene 203-50,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 10.9",<Flags(allows_duplicate_labels=True)>
+*OC1C(CO)OC(*)C(O)C1O,0.6,OCC(O)CO,0.4,,,,,20.0,100.0,444.4100000000001,McKeen 2017 (extracted),low_confidence,medium,1,PCL/starch/glycerol 0/60/40,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 13.13",<Flags(allows_duplicate_labels=True)>
+*CC*,0.281,*CC(*)O,0.719,,,,,40.0,95.0,0.87,McKeen 2017 (extracted),use,high,1,Soarnol 38 mol%,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.72",<Flags(allows_duplicate_labels=True)>
+*CC*,0.23,*CC(*)O,0.77,,,,,40.0,90.0,1.127347763707772,McKeen 2017 (extracted),use,high,3,EVAL EF-F; EVAL EF-XL; EVAL F,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.68, Table 9.69",<Flags(allows_duplicate_labels=True)>
+*CC*,0.23,*CC(*)O,0.77,,,,,40.0,95.0,1.35,McKeen 2017 (extracted),use,high,1,Soarnol 32 mol%,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.72",<Flags(allows_duplicate_labels=True)>
+*CC*,0.219,*C(F)(F)C(F)(F)*,0.781,,,,,20.0,85.0,0.103,McKeen 2017 (extracted),use,high,1,Dyneon 6235G,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.66",<Flags(allows_duplicate_labels=True)>
+*CC*,0.206,*CC(*)O,0.794,,,,,40.0,95.0,1.605,McKeen 2017 (extracted),use,high,1,Soarnol 29 mol%,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.72",<Flags(allows_duplicate_labels=True)>
+*CC*,0.3,*C1C2CCC(C2)C1*,0.7,,,,,23.0,85.0,0.03281251646256851,McKeen 2017 (extracted),use,low,5,TOPAS 5013; TOPAS 6013; TOPAS 6015; TOPAS 6017; TOPAS 8077,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 9.38",<Flags(allows_duplicate_labels=True)>
+*CC(*)c1ccccc1,0.92,*CC=CC*,0.08,,,,,23.0,85.0,1.3,McKeen 2017 (extracted),use,medium,1,INEOS Polystyrol 476L,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 5.4",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.04,,,,,20.0,85.0,0.0223,McKeen 2017 (extracted),use,medium,1,Dyneon 6510N,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.33",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.04,,,,,30.0,90.0,0.04180454372544871,McKeen 2017 (extracted),use,medium,1,"Hyflon PFA (P0, Ep)","McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.36",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.04,,,,,40.0,90.0,0.09426066129941621,McKeen 2017 (extracted),use,medium,1,"Hyflon PFA (P0, Ep)","McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.36",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.04,,,,,50.0,90.0,0.2011880575109739,McKeen 2017 (extracted),use,medium,1,"Hyflon PFA (P0, Ep)","McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.36",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.04,,,,,60.0,90.0,0.4085654190971892,McKeen 2017 (extracted),use,medium,1,"Hyflon PFA (P0, Ep)","McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.36",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.04,,,,,70.0,90.0,0.7929822331940517,McKeen 2017 (extracted),use,medium,1,"Hyflon PFA (P0, Ep)","McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.36",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.04,,,,,80.0,90.0,1.476840419708021,McKeen 2017 (extracted),use,medium,1,"Hyflon PFA (P0, Ep)","McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.36",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.97,*C(F)(F)C(*)(F)OC(F)(F)F,0.03,,,,,30.0,90.0,0.0121224762880424,McKeen 2017 (extracted),digitized,low,1,Hyflon MFA (Fig 11.20),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 11.20",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.97,*C(F)(F)C(*)(F)OC(F)(F)F,0.03,,,,,40.0,90.0,0.02861163349374951,McKeen 2017 (extracted),digitized,low,1,Hyflon MFA (Fig 11.20),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 11.20",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.97,*C(F)(F)C(*)(F)OC(F)(F)F,0.03,,,,,50.0,90.0,0.06495911620661769,McKeen 2017 (extracted),digitized,low,1,Hyflon MFA (Fig 11.20),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 11.20",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.97,*C(F)(F)C(*)(F)OC(F)(F)F,0.03,,,,,60.0,90.0,0.1423895128544919,McKeen 2017 (extracted),digitized,low,1,Hyflon MFA (Fig 11.20),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 11.20",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.97,*C(F)(F)C(*)(F)OC(F)(F)F,0.03,,,,,70.0,90.0,0.290675570473682,McKeen 2017 (extracted),digitized,low,1,Hyflon MFA (Fig 11.20),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 11.20",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.97,*C(F)(F)C(*)(F)OC(F)(F)F,0.03,,,,,80.0,90.0,0.5763843741314026,McKeen 2017 (extracted),digitized,low,1,Hyflon MFA (Fig 11.20),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 11.20",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.97,*C(F)(F)C(*)(F)OC(F)(F)F,0.03,,,,,90.0,90.0,1.112961698550045,McKeen 2017 (extracted),digitized,low,1,Hyflon MFA (Fig 11.20),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 11.20",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.97,*C(F)(F)C(*)(F)OC(F)(F)F,0.03,,,,,100.0,90.0,2.097401606008573,McKeen 2017 (extracted),digitized,low,1,Hyflon MFA (Fig 11.20),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 11.20",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.999,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.001,,,,,20.0,85.0,0.018,McKeen 2017 (extracted),use,high,1,Dyneon TFM 1700,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.14",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.999,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.001,,,,,40.0,85.0,0.06959999999999998,McKeen 2017 (extracted),use,high,1,Dyneon TFM 1700,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.14",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.999,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.001,,,,,80.0,85.0,0.9654,McKeen 2017 (extracted),use,high,1,Dyneon TFM 1700,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.14",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,1.0,,,,,,,20.0,85.0,0.017,McKeen 2017 (extracted),use,high,1,Dyneon TF 1750,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.15",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,1.0,,,,,,,40.0,85.0,0.087,McKeen 2017 (extracted),use,high,1,Dyneon TF 1750,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 11.15",<Flags(allows_duplicate_labels=True)>
+*CC(*)c1ccccc1,1.0,,,,,,,23.0,85.0,1.2,McKeen 2017 (extracted),use,high,1,INEOS Polystyrol 168N,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 5.2",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,10.0,90.0,0.0221202335205055,McKeen 2017 (extracted),digitized,high,1,LDPE (Fig 9.16),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 9.16",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,20.0,90.0,0.06259626936103471,McKeen 2017 (extracted),digitized,high,1,LDPE (Fig 9.16),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 9.16",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,30.0,90.0,0.1688617757365623,McKeen 2017 (extracted),digitized,high,1,LDPE (Fig 9.16),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 9.16",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,40.0,90.0,0.4363510168320303,McKeen 2017 (extracted),digitized,high,1,LDPE (Fig 9.16),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 9.16",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,50.0,90.0,1.084642898385479,McKeen 2017 (extracted),digitized,high,1,LDPE (Fig 9.16),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 9.16",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,60.0,90.0,2.603022992257568,McKeen 2017 (extracted),digitized,high,1,LDPE (Fig 9.16),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 9.16",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,70.0,90.0,6.050747555236582,McKeen 2017 (extracted),digitized,high,1,LDPE (Fig 9.16),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 9.16",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,80.0,90.0,13.66196598029917,McKeen 2017 (extracted),digitized,high,1,LDPE (Fig 9.16),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 9.16",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,90.0,90.0,30.03874058742209,McKeen 2017 (extracted),digitized,high,1,LDPE (Fig 9.16),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 9.16",<Flags(allows_duplicate_labels=True)>
+*CCCCCC(=O)O*,1.0,,,,,,,20.0,100.0,32.41013471122884,McKeen 2017 (extracted),low_confidence,medium,2,PCL/starch/glycerol 100/0/0,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 13.13",<Flags(allows_duplicate_labels=True)>
+*NCCCCCC(*)=O,1.0,,,,,,,37.8,90.0,7.518179093038419,McKeen 2017 (extracted),use,high,2,Capron nylon 6,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 8.3",<Flags(allows_duplicate_labels=True)>
+*OCCCCOC(=O)c1ccc(cc1)C(=O)*,1.0,,,,,,,23.0,85.0,2.5,McKeen 2017 (extracted),use,high,1,Ultradur PBT,"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Table 6.9",<Flags(allows_duplicate_labels=True)>
+*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)*,1.0,,,,,,,30.0,90.0,2.182045731847642,McKeen 2017 (extracted),digitized,high,1,Polycarbonate (Fig 6.8),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 6.8",<Flags(allows_duplicate_labels=True)>
+*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)*,1.0,,,,,,,50.0,90.0,6.347742098028436,McKeen 2017 (extracted),digitized,high,1,Polycarbonate (Fig 6.8),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 6.8",<Flags(allows_duplicate_labels=True)>
+*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)*,1.0,,,,,,,60.0,90.0,10.25204492552342,McKeen 2017 (extracted),digitized,high,1,Polycarbonate (Fig 6.8),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 6.8",<Flags(allows_duplicate_labels=True)>
+*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)*,1.0,,,,,,,70.0,90.0,16.03767950841095,McKeen 2017 (extracted),digitized,high,1,Polycarbonate (Fig 6.8),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 6.8",<Flags(allows_duplicate_labels=True)>
+*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)*,1.0,,,,,,,80.0,90.0,24.36944822656469,McKeen 2017 (extracted),digitized,high,1,Polycarbonate (Fig 6.8),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 6.8",<Flags(allows_duplicate_labels=True)>
+*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)*,1.0,,,,,,,90.0,90.0,36.05904468930521,McKeen 2017 (extracted),digitized,high,1,Polycarbonate (Fig 6.8),"McKeen, Permeability Properties of Plastics and Elastomers, 4th ed. (2017), Fig 6.8",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,25.0,90.0,0.04628756054207111,handbooks/papers (extracted),converted,high,5,LDPE (density 0.914); HDPE (density 0.964); PE d0.960; PE d0.938; PE d0.922,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1447 | Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(*)C,1.0,,,,,,,30.0,90.0,0.1352413760884736,handbooks/papers (extracted),converted,high,1,PP (cryst. 50%),"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1448",<Flags(allows_duplicate_labels=True)>
+*CC(*)C,1.0,,,,,,,23.0,90.0,0.0277324790042617,handbooks/papers (extracted),converted,high,1,BOPP Trespaphan GND,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1448",<Flags(allows_duplicate_labels=True)>
+*CC(*)c1ccccc1,1.0,,,,,,,25.0,90.0,0.925317420069792,handbooks/papers (extracted),converted,high,3,PS; PS biaxially oriented,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1448 | Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(*)c1ccccc1,1.0,,,,,,,23.0,90.0,1.258492876332635,handbooks/papers (extracted),converted,high,1,PS biaxially oriented,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1448",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C(=O)OC,1.0,,,,,,,23.0,90.0,0.8425056912687097,handbooks/papers (extracted),converted,high,1,PMMA,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1449",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C(=O)OCC,1.0,,,,,,,25.0,90.0,4.710682382771195,handbooks/papers (extracted),converted,high,1,PEMA,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1449",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C(=O)OCC,1.0,,,,,,,65.0,90.0,45.05011583097505,handbooks/papers (extracted),converted,high,1,PEMA,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1449",<Flags(allows_duplicate_labels=True)>
+*CC(*)C#N,1.0,,,,,,,25.0,90.0,0.2965658352700043,handbooks/papers (extracted),converted,high,2,PAN,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450 | Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(*)C#N,0.68,*CC(*)C(=O)OC,0.22,*CC=CC*,0.1,,,25.0,90.0,0.9698463729234813,handbooks/papers (extracted),converted,medium,1,Barex,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)C#N,0.86,*CC(*)c1ccccc1,0.14,,,,,25.0,90.0,1.266738119736792,handbooks/papers (extracted),converted,high,1,AN/S 86/14,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)C#N,0.66,*CC(*)c1ccccc1,0.34,,,,,25.0,90.0,2.968917468133106,handbooks/papers (extracted),converted,high,1,AN/S 66/34,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)C#N,0.57,*CC(*)c1ccccc1,0.43,,,,,25.0,90.0,3.562700961759727,handbooks/papers (extracted),converted,high,1,AN/S 57/43,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)C#N,0.39,*CC(*)c1ccccc1,0.61,,,,,25.0,90.0,3.760628792968602,handbooks/papers (extracted),converted,high,1,AN/S 39/61,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)C#N,0.79,*CC(*)C(=O)OC,0.15,*CC=CC*,0.06,,,25.0,90.0,1.919899962726075,handbooks/papers (extracted),converted,high,1,AN/MA/BD 79/15/6,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,1.0,,,,,,,25.0,90.0,0.6135762767475086,handbooks/papers (extracted),converted,high,1,PMAN,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,0.9,*CC(*)c1ccccc1,0.1,,,,,25.0,90.0,0.5146123611430717,handbooks/papers (extracted),converted,low,1,Lopac,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,0.97,*CC(*)c1ccccc1,0.03,,,,,25.0,90.0,0.7323329754728328,handbooks/papers (extracted),converted,high,1,MAN/S 97/3,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,0.82,*CC(*)c1ccccc1,0.18,,,,,25.0,90.0,1.385494818462116,handbooks/papers (extracted),converted,high,1,MAN/S 82/18,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,0.61,*CC(*)c1ccccc1,0.39,,,,,25.0,90.0,2.573061805715358,handbooks/papers (extracted),converted,high,1,MAN/S 61/39,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,0.53,*CC(*)c1ccccc1,0.47,,,,,25.0,90.0,2.770989636924233,handbooks/papers (extracted),converted,high,1,MAN/S 53/47,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,0.38,*CC(*)c1ccccc1,0.62,,,,,25.0,90.0,3.16684529934198,handbooks/papers (extracted),converted,high,1,MAN/S 38/62,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,0.18,*CC(*)c1ccccc1,0.82,,,,,25.0,90.0,2.968917468133106,handbooks/papers (extracted),converted,high,1,MAN/S 18/82,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,0.88,*CC(*)c1ccccc1,0.07,*CC=CC*,0.05,,,25.0,90.0,0.8906752404399318,handbooks/papers (extracted),converted,high,1,MAN/S/BD 88/7/5,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,0.83,*CC(*)c1ccccc1,0.07,*CC=CC*,0.1,,,25.0,90.0,0.9896391560443688,handbooks/papers (extracted),converted,high,1,MAN/S/BD 83/7/10,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C#N,0.78,*CC(*)c1ccccc1,0.07,*CC=CC*,0.15,,,25.0,90.0,1.147981421011468,handbooks/papers (extracted),converted,high,1,MAN/S/BD 78/7/15,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1450",<Flags(allows_duplicate_labels=True)>
+*CC(*)O,1.0,,,,,,,25.0,90.0,0.01039121113846587,handbooks/papers (extracted),low_confidence,high,1,PVOH,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1451",<Flags(allows_duplicate_labels=True)>
+*CC1CC(*)OC(CCC)O1,1.0,,,,,,,25.0,90.0,1.203401213749952,handbooks/papers (extracted),converted,medium,1,PVB,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1451",<Flags(allows_duplicate_labels=True)>
+*CC(*)Cl,1.0,,,,,,,25.0,90.0,0.1922578369578618,handbooks/papers (extracted),converted,high,2,PVC unplasticized; PVC,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1451 | Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(*)(Cl)Cl,0.88,*CC(*)Cl,0.12,,,,,25.0,90.0,0.01156887750131292,handbooks/papers (extracted),converted,low,2,PVDC (Saran); PVDC Saran,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1452 | Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(*)(Cl)Cl,0.8756,*CC(*)Cl,0.1194,CCCCOC(=O)CC(CC(=O)OCCCC)(OC(C)=O)C(=O)OCCCC,0.005,,,30.0,90.0,0.003659472529452814,handbooks/papers (extracted),converted,high,1,VDC/VC 88/12 + 0.5% ATBC,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1452",<Flags(allows_duplicate_labels=True)>
+*CC(*)(Cl)Cl,0.8562,*CC(*)Cl,0.1168,CCCCOC(=O)CC(CC(=O)OCCCC)(OC(C)=O)C(=O)OCCCC,0.027,,,30.0,90.0,0.008141000482188509,handbooks/papers (extracted),converted,high,1,VDC/VC 88/12 + 2.7% ATBC,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1452",<Flags(allows_duplicate_labels=True)>
+*CC(*)(Cl)Cl,0.8369,*CC(*)Cl,0.1141,CCCCOC(=O)CC(CC(=O)OCCCC)(OC(C)=O)C(=O)OCCCC,0.049,,,30.0,90.0,0.01264904635180429,handbooks/papers (extracted),converted,high,1,VDC/VC 88/12 + 4.9% ATBC,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1453",<Flags(allows_duplicate_labels=True)>
+*CC(*)(Cl)Cl,0.8166,*CC(*)Cl,0.1114,CCCCOC(=O)CC(CC(=O)OCCCC)(OC(C)=O)C(=O)OCCCC,0.072,,,30.0,90.0,0.01957022265750854,handbooks/papers (extracted),converted,high,1,VDC/VC 88/12 + 7.2% ATBC,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1453",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.96,*C(F)(F)C(*)(F)OC(F)(F)C(F)(F)C(F)(F)F,0.04,,,,,23.0,90.0,0.02351995054791814,handbooks/papers (extracted),converted,medium,1,PFA Hostaflon,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1453",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.85,*C(F)(F)C(*)(F)C(F)(F)F,0.15,,,,,25.0,90.0,0.02533476239473583,handbooks/papers (extracted),converted,medium,1,FEP Teflon,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1453",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,0.85,*C(F)(F)C(*)(F)C(F)(F)F,0.15,,,,,70.0,90.0,0.726985784660781,handbooks/papers (extracted),converted,medium,1,FEP Teflon,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1453",<Flags(allows_duplicate_labels=True)>
+*CC*,0.219,*C(F)(F)C(F)(F)*,0.781,,,,,23.0,90.0,0.004914616532400804,handbooks/papers (extracted),low_confidence,high,1,ETFE Hostaflon ET (ref 54),"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1453",<Flags(allows_duplicate_labels=True)>
+*CC*,0.219,*C(F)(F)C(F)(F)*,0.781,,,,,25.0,90.0,0.1464665950945666,handbooks/papers (extracted),converted,high,1,ETFE Hostaflon ET (ref 73),"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1453",<Flags(allows_duplicate_labels=True)>
+*CC*,0.219,*C(F)(F)C(F)(F)*,0.781,,,,,80.0,90.0,3.405799621941768,handbooks/papers (extracted),converted,high,1,ETFE Hostaflon ET (ref 73),"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1453",<Flags(allows_duplicate_labels=True)>
+*C(F)(Cl)C(F)(F)*,1.0,,,,,,,25.0,90.0,0.0004314826720353447,handbooks/papers (extracted),converted,high,1,PCTFE Kel-F 300,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1453",<Flags(allows_duplicate_labels=True)>
+*CC*,0.194,*C(F)(Cl)C(F)(F)*,0.806,,,,,23.0,90.0,0.004914616532400804,handbooks/papers (extracted),converted,high,1,ECTFE Halar (ref 54),"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1454",<Flags(allows_duplicate_labels=True)>
+*CC(Cl)=CC*,1.0,,,,,,,25.0,90.0,1.351847087156608,handbooks/papers (extracted),converted,high,1,Neoprene G,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1455",<Flags(allows_duplicate_labels=True)>
+*CC(Cl)=CC*,1.0,,,,,,,23.0,90.0,1.469119299149813,handbooks/papers (extracted),converted,high,1,Neoprene W,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1455",<Flags(allows_duplicate_labels=True)>
+*CC*,0.6,*CC(*)C,0.4,,,,,23.0,90.0,0.2755695698524738,handbooks/papers (extracted),converted,low,1,EPDM,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1455",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C,0.98,*CC(C)=CC*,0.02,,,,,23.0,90.0,0.6441658097825343,handbooks/papers (extracted),converted,high,1,Butyl rubber 98/2,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1455",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C,0.98,*CC(C)=CC*,0.02,,,,,37.5,90.0,0.3325591609859611,handbooks/papers (extracted),converted,high,1,Butyl rubber 98/2,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1455",<Flags(allows_duplicate_labels=True)>
+*CC(C)=CC*,1.0,,,,,,,25.0,90.0,1.044212630373005,handbooks/papers (extracted),converted,high,3,"Natural rubber; Gutta percha (trans-PI, vulc.)","Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1455 | Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(C)(Cl)CC*,1.0,,,,,,,25.0,90.0,8.115041079563824,handbooks/papers (extracted),converted,medium,1,Pliofilm NO (rubber hydrochloride),"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1456",<Flags(allows_duplicate_labels=True)>
+*Cc1cc(Cl)c(C*)cc1Cl,1.0,,,,,,,25.0,90.0,0.009837013211081025,handbooks/papers (extracted),converted,high,1,Parylene D,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1456",<Flags(allows_duplicate_labels=True)>
+*OC*,1.0,,,,,,,25.0,90.0,1.351847087156608,handbooks/papers (extracted),converted,high,1,POM,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1456",<Flags(allows_duplicate_labels=True)>
+*OC*,0.972,*CC=CC*,0.028,,,,,25.0,90.0,1.97531975546456,handbooks/papers (extracted),converted,high,1,POM + 2.8% BD graft,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1456",<Flags(allows_duplicate_labels=True)>
+*OC*,1.0,,,,,,,23.0,90.0,0.7407029202404074,handbooks/papers (extracted),converted,medium,1,POM Hostaform,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1456",<Flags(allows_duplicate_labels=True)>
+*Oc1c(C)cc(*)cc1C,1.0,,,,,,,25.0,90.0,6.026902460310206,handbooks/papers (extracted),converted,high,1,PPO,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1456",<Flags(allows_duplicate_labels=True)>
+*Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OC(=O)*,1.0,,,,,,,25.0,90.0,2.078242227693174,handbooks/papers (extracted),converted,high,1,PC Lexan,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1456",<Flags(allows_duplicate_labels=True)>
+*OCCOC(=O)c1ccc(cc1)C(=O)*,1.0,,,,,,,25.0,90.0,0.2031305581836577,handbooks/papers (extracted),converted,high,3,PET Mylar A; PET; PET Mylar,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1457 | Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*OCCOC(=O)c1ccc(cc1)C(=O)*,1.0,,,,,,,23.0,90.0,0.2000951016763186,handbooks/papers (extracted),converted,high,1,PET Hostaphan,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1457",<Flags(allows_duplicate_labels=True)>
+*O[Si](*)(C)C,1.0,,,,,,,35.0,90.0,113.5296110913884,handbooks/papers (extracted),converted,high,1,"PDMS (10% filler, vulcanized)","Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1459",<Flags(allows_duplicate_labels=True)>
+*O[Si](*)(C)CCC(F)(F)F,1.0,,,,,,,25.0,90.0,31.76741690902425,handbooks/papers (extracted),converted,medium,1,Poly(trifluoropropyl methyl siloxane),"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1459",<Flags(allows_duplicate_labels=True)>
+O=C1c2cc3c(cc2C(=O)N1c1ccc(cc1)Oc1ccc(*)cc1)C(=O)N(*)C3=O,1.0,,,,,,,30.0,90.0,1.142922217532003,handbooks/papers (extracted),converted,high,1,Kapton,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1460",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1cccc(c1)Cc1cccc(*)c1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,0.5759699888178226,handbooks/papers (extracted),converted,high,1,"BTDA-m,m'-MDA","Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1460",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1cccc(c1)Cc1ccc(*)cc1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,1.134126472826847,handbooks/papers (extracted),converted,high,1,"BTDA-m,p'-MDA","Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1460",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1ccc(cc1)Cc1ccc(*)cc1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,1.947609859095318,handbooks/papers (extracted),converted,high,1,"BTDA-p,p'-MDA","Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1460",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1ccc(cc1)Oc1ccc(*)cc1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,1.423101106391802,handbooks/papers (extracted),converted,high,1,BTDA-ODA,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1460",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1ccc(cc1)-c1ccc(*)cc1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,0.1868438726611768,handbooks/papers (extracted),converted,high,1,BTDA-benzidine,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1ccc(*)cc1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,0.4572132900924982,handbooks/papers (extracted),converted,high,1,BTDA-p-PDA,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1cccc(*)c1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,1.591339762919345,handbooks/papers (extracted),converted,high,1,BTDA-m-PDA,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1ccc(cc1)Sc1ccc(*)cc1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,1.557692031613837,handbooks/papers (extracted),converted,high,1,BTDA-diaminodiphenyl sulfide,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1cccc(c1)C(=O)c1cccc(*)c1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,0.8471311175739796,handbooks/papers (extracted),converted,high,1,"BTDA-m,m'-DABP","Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1cccc(c1)C(=O)c1ccc(*)cc1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,1.031204000598232,handbooks/papers (extracted),converted,high,1,"BTDA-m,p'-DABP","Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1ccc(cc1)C(=O)c1ccc(*)cc1)C(=O)c2ccc3c(c2)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,1.185587708941154,handbooks/papers (extracted),converted,high,1,"BTDA-p,p'-DABP","Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2cc3c(cc2C(=O)N1c1ccc(cc1)-c1ccc(*)cc1)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,0.2592854588836246,handbooks/papers (extracted),converted,high,1,PMDA-benzidine,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2cc3c(cc2C(=O)N1c1cccc(c1)C(=O)c1cccc(*)c1)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,1.438935332888512,handbooks/papers (extracted),converted,high,1,"PMDA-m,m'-DABP","Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2cc3c(cc2C(=O)N1c1ccc(cc1)C(=O)c1ccc(*)cc1)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,1.997091816897536,handbooks/papers (extracted),converted,high,1,"PMDA-p,p'-DABP","Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2cc3c(cc2C(=O)N1c1ccc(cc1)Oc1ccc(*)cc1)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,3.725001783351004,handbooks/papers (extracted),converted,high,1,PMDA-ODA,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2cc3c(cc2C(=O)N1c1ccc(cc1)Sc1ccc(*)cc1)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,3.725001783351004,handbooks/papers (extracted),converted,high,1,PMDA-diaminodiphenyl sulfide,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+O=C1c2cc3c(cc2C(=O)N1c1ccc(cc1)Cc1ccc(*)cc1)C(=O)N(*)C3=O,1.0,,,,,,,25.0,90.0,3.131218289724383,handbooks/papers (extracted),converted,high,1,PMDA-MDA,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1461",<Flags(allows_duplicate_labels=True)>
+*OC1C(CO)OC(*)C(O)C1O,1.0,,,,,,,25.0,90.0,37.40836009847715,handbooks/papers (extracted),converted,high,1,Cellophane (cellulose hydrate),"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1462",<Flags(allows_duplicate_labels=True)>
+*OC1C(COC(C)=O)OC(*)C(OC(C)=O)C1OC(C)=O,0.5,*OC1C(CO)OC(*)C(OC(C)=O)C1OC(C)=O,0.5,,,,,25.0,90.0,8.993273094697885,handbooks/papers (extracted),converted,low,3,Cellulose acetate,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1462 | Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*OC1C(CO[N+](=O)[O-])OC(*)C(O[N+](=O)[O-])C1O[N+](=O)[O-],0.3,*OC1C(CO)OC(*)C(O[N+](=O)[O-])C1O[N+](=O)[O-],0.7,,,,,25.0,90.0,9.34219363305884,handbooks/papers (extracted),converted,low,1,Cellulose nitrate,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1462",<Flags(allows_duplicate_labels=True)>
+*OC1C(COCC)OC(*)C(OCC)C1OCC,0.5,*OC1C(CO)OC(*)C(OCC)C1OCC,0.5,,,,,25.0,90.0,13.26116469099454,handbooks/papers (extracted),converted,low,1,Ethyl cellulose,"Polymer Handbook 4th ed. (Brandrup, Immergut, Grulke 1999), Pauly, Table 1, p1463",<Flags(allows_duplicate_labels=True)>
+*C(F)(F)C(F)(F)*,1.0,,,,,,,25.0,90.0,0.004458465775002172,handbooks/papers (extracted),converted,high,1,PTFE,"Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(*)(C)C,0.98,*CC(C)=CC*,0.02,,,,,25.0,90.0,0.01932001835834275,handbooks/papers (extracted),converted,high,1,Butyl rubber,"Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(*)C,1.0,,,,,,,25.0,90.0,0.07579391817503695,handbooks/papers (extracted),converted,high,1,PP d0.907,"Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(*)Cl,0.87,*CC(*)OC(C)=O,0.13,,,,,25.0,90.0,0.104030868083384,handbooks/papers (extracted),converted,low,1,PVC-VAc,"Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC=CC*,1.0,,,,,,,25.0,90.0,0.6984929714170072,handbooks/papers (extracted),converted,high,1,Polybutadiene,"Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(*)c1ccccc1,0.25,*CC=CC*,0.75,,,,,25.0,90.0,0.1337539732500652,handbooks/papers (extracted),converted,medium,1,SBR,"Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC=CC*,0.62,*CC(*)C#N,0.38,,,,,25.0,90.0,0.2229232887501087,handbooks/papers (extracted),converted,low,1,NBR (62%),"Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*NCCCCCCNC(=O)CCCCC(*)=O,1.0,,,,,,,25.0,95.0,1.066729218759779,handbooks/papers (extracted),converted,high,1,Nylon 66 (95% RH),"Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*OC1C(COC(C)=O)OC(*)C(OC(C)=O)C1OC(C)=O,0.425,*OC1C(CO)OC(*)C(OC(C)=O)C1OC(C)=O,0.425,CCCCOC(=O)c1ccccc1C(=O)OCCCC,0.15,,,25.0,90.0,10.99754891167203,handbooks/papers (extracted),converted,low,1,Cellulose acetate + 15% DBP,"Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC(*)O,1.0,,,,,,,25.0,97.0,67.27329469392168,handbooks/papers (extracted),converted,high,1,PVOH (p=2.3 cmHg),"Comyn (ed.) Polymer Permeability 1985, Rogers ch., Table 3 (25 C)",<Flags(allows_duplicate_labels=True)>
+*CC*,0.231,*CC(*)O,0.769,,,,,38.0,90.0,5.47243,handbooks/papers (extracted),use,low,1,"EVAL (EVOH, ~32 mol% E assumed)","Comyn (ed.) 1985, Ashley ch., Table 9 (38 C/90%)",<Flags(allows_duplicate_labels=True)>
+*CC(*)(Cl)Cl,0.88,*CC(*)Cl,0.12,,,,,38.0,90.0,0.1007752463155655,handbooks/papers (extracted),use,low,5,Saran high barrier; Saran Wrap 18; Saran Wrap 18L; Saran Wrap 19; Saran Wrap 28,"Comyn (ed.) 1985, Ashley ch., Table 9 (38 C/90%) | Plastics Design Library, Permeability Properties of Plastics and Elastomers (scan, database_poly.pdf)",<Flags(allows_duplicate_labels=True)>
+*CC(*)C,1.0,,,,,,,38.0,90.0,0.098425,handbooks/papers (extracted),use,high,1,PP,"Comyn (ed.) 1985, Ashley ch., Table 9 (38 C/90%)",<Flags(allows_duplicate_labels=True)>
+*CC*,1.0,,,,,,,38.0,90.0,0.2604080727915323,handbooks/papers (extracted),use,high,2,HDPE; LDPE,"Comyn (ed.) 1985, Ashley ch., Table 9 (38 C/90%)",<Flags(allows_duplicate_labels=True)>
+*CC(*)c1ccccc1,1.0,,,,,,,38.0,90.0,3.34645,handbooks/papers (extracted),use,high,1,PS,"Comyn (ed.) 1985, Ashley ch., Table 9 (38 C/90%)",<Flags(allows_duplicate_labels=True)>
+*OC(C)CC(*)=O,0.9309,*OC(CC)CC(*)=O,0.0691,,,,,6.2,100.0,0.04500000000000001,handbooks/papers (extracted),use,medium,1,PHBV-6,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC(C)CC(*)=O,0.9309,*OC(CC)CC(*)=O,0.0691,,,,,25.0,100.0,0.325,handbooks/papers (extracted),use,medium,1,PHBV-6,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC(C)CC(*)=O,0.9309,*OC(CC)CC(*)=O,0.0691,,,,,49.0,100.0,3.1,handbooks/papers (extracted),use,medium,1,PHBV-6,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC(C)CC(*)=O,0.8631,*OC(CC)CC(*)=O,0.1369,,,,,6.2,100.0,0.07750000000000001,handbooks/papers (extracted),use,medium,1,PHBV-12,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC(C)CC(*)=O,0.8631,*OC(CC)CC(*)=O,0.1369,,,,,25.0,100.0,0.525,handbooks/papers (extracted),use,medium,1,PHBV-12,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC(C)CC(*)=O,0.8631,*OC(CC)CC(*)=O,0.1369,,,,,49.0,100.0,5.100000000000001,handbooks/papers (extracted),use,medium,1,PHBV-12,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC(C)CC(*)=O,0.7967,*OC(CC)CC(*)=O,0.2033,,,,,6.2,100.0,0.08750000000000002,handbooks/papers (extracted),use,medium,1,PHBV-18,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC(C)CC(*)=O,0.7967,*OC(CC)CC(*)=O,0.2033,,,,,49.0,100.0,6.125,handbooks/papers (extracted),use,medium,1,PHBV-18,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC(C)C(*)=O,1.0,,,,,,,6.2,100.0,0.9545941546018392,handbooks/papers (extracted),use,high,2,PLA (cryst.); PLA (amorph.),"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC(C)C(*)=O,1.0,,,,,,,49.0,100.0,15.13068075137401,handbooks/papers (extracted),use,high,2,PLA (cryst.); PLA (amorph.),"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*CCCCCC(=O)O*,1.0,,,,,,,6.2,100.0,1.025,handbooks/papers (extracted),use,high,1,PCL,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*CCCCCC(=O)O*,1.0,,,,,,,25.0,100.0,4.425,handbooks/papers (extracted),use,high,1,PCL,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*CCCCCC(=O)O*,1.0,,,,,,,49.0,100.0,29.25,handbooks/papers (extracted),use,high,1,PCL,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OCCCCOC(=O)CCC(*)=O,1.0,,,,,,,6.2,100.0,1.475,handbooks/papers (extracted),use,medium,1,Bionolle (PBS),"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OCCCCOC(=O)CCC(*)=O,1.0,,,,,,,25.0,100.0,8.25,handbooks/papers (extracted),use,medium,1,Bionolle (PBS),"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OCCCCOC(=O)CCC(*)=O,1.0,,,,,,,49.0,100.0,60.49999999999999,handbooks/papers (extracted),use,medium,1,Bionolle (PBS),"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OCCCCOC(=O)CCCCC(*)=O,0.5,*NCCCCCC(*)=O,0.5,,,,,6.2,100.0,3.35,handbooks/papers (extracted),use,low,1,BAK 1095 (PBA-co-caprolactam),"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OCCCCOC(=O)CCCCC(*)=O,0.5,*NCCCCCC(*)=O,0.5,,,,,25.0,100.0,17.0,handbooks/papers (extracted),use,low,1,BAK 1095 (PBA-co-caprolactam),"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OCCCCOC(=O)CCCCC(*)=O,0.5,*NCCCCCC(*)=O,0.5,,,,,49.0,100.0,76.74999999999999,handbooks/papers (extracted),use,low,1,BAK 1095 (PBA-co-caprolactam),"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC1C(COC(=O)CC)OC(*)C(OC(=O)CC)C1OC(=O)CC,0.8,*OC1C(CO)OC(*)C(OC(C)=O)C1OC(C)=O,0.2,,,,,6.2,100.0,14.75,handbooks/papers (extracted),use,low,1,CAP,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC1C(COC(=O)CC)OC(*)C(OC(=O)CC)C1OC(=O)CC,0.8,*OC1C(CO)OC(*)C(OC(C)=O)C1OC(C)=O,0.2,,,,,25.0,100.0,42.50000000000001,handbooks/papers (extracted),use,low,1,CAP,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC1C(COC(=O)CC)OC(*)C(OC(=O)CC)C1OC(=O)CC,0.8,*OC1C(CO)OC(*)C(OC(C)=O)C1OC(C)=O,0.2,,,,,49.0,100.0,130.0000000000001,handbooks/papers (extracted),use,low,1,CAP,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC1C(COC(C)=O)OC(*)C(OC(C)=O)C1OC(C)=O,0.5,*OC1C(CO)OC(*)C(OC(C)=O)C1OC(C)=O,0.5,,,,,6.2,100.0,25.5,handbooks/papers (extracted),use,low,1,CA,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*OC1C(COC(C)=O)OC(*)C(OC(C)=O)C1OC(C)=O,0.5,*OC1C(CO)OC(*)C(OC(C)=O)C1OC(C)=O,0.5,,,,,25.0,100.0,73.0,handbooks/papers (extracted),use,low,1,CA,"Shogren, J Environ Polym Degrad 5 (1997) 91, Table I",<Flags(allows_duplicate_labels=True)>
+*NCCCCCC(*)=O,1.0,,,,,,,37.7,100.0,4.56,handbooks/papers (extracted),use,high,1,Capran 1200 BOPA6 12 um,AdvanSix Capran 1200 TDS,<Flags(allows_duplicate_labels=True)>
+*c1ccc(Oc2ccc(N3C(=O)c4ccc(-c5ccc6c(c5)C(=O)N(*)C6=O)cc4C3=O)cc2)cc1,1.0,,,,,,,37.8,85.0,0.411825,handbooks/papers (extracted),use,high,1,BPDA-ODA/DABA 10:0,"Zhang et al., Polymers 2017, 9, 677 (from your CSV)",<Flags(allows_duplicate_labels=True)>
+*c1ccc(Oc2ccc(N3C(=O)c4ccc(-c5ccc6c(c5)C(=O)N(*)C6=O)cc4C3=O)cc2)cc1,0.7226,O=C1c2ccc(cc2C(=O)N1c1cc(*)cc(c1)C(=O)O)-c1ccc2c(c1)C(=O)N(*)C2=O,0.2774,,,,,37.8,85.0,0.263415,handbooks/papers (extracted),use,high,1,BPDA-ODA/DABA 7:3,"Zhang et al., Polymers 2017, 9, 677 (from your CSV)",<Flags(allows_duplicate_labels=True)>
+*c1ccc(Oc2ccc(N3C(=O)c4ccc(-c5ccc6c(c5)C(=O)N(*)C6=O)cc4C3=O)cc2)cc1,0.5275,O=C1c2ccc(cc2C(=O)N1c1cc(*)cc(c1)C(=O)O)-c1ccc2c(c1)C(=O)N(*)C2=O,0.4725,,,,,37.8,85.0,0.172575,handbooks/papers (extracted),use,high,1,BPDA-ODA/DABA 5:5,"Zhang et al., Polymers 2017, 9, 677 (from your CSV)",<Flags(allows_duplicate_labels=True)>
+*c1ccc(Oc2ccc(N3C(=O)c4ccc(-c5ccc6c(c5)C(=O)N(*)C6=O)cc4C3=O)cc2)cc1,0.3237,O=C1c2ccc(cc2C(=O)N1c1cc(*)cc(c1)C(=O)O)-c1ccc2c(c1)C(=O)N(*)C2=O,0.6763,,,,,37.8,85.0,0.160835,handbooks/papers (extracted),use,high,1,BPDA-ODA/DABA 3:7,"Zhang et al., Polymers 2017, 9, 677 (from your CSV)",<Flags(allows_duplicate_labels=True)>
+O=C1c2ccc(cc2C(=O)N1c1cc(*)cc(c1)C(=O)O)-c1ccc2c(c1)C(=O)N(*)C2=O,1.0,,,,,,,37.8,85.0,0.04335,handbooks/papers (extracted),use,high,1,BPDA-ODA/DABA 0:10,"Zhang et al., Polymers 2017, 9, 677 (from your CSV)",<Flags(allows_duplicate_labels=True)>
+*CC(*)c1ccccc1,0.75,*CC=CC*,0.25,,,,,23.0,85.0,1.248759384349122,handbooks/papers (extracted),assumed_conditions,low,2,SBS Styrolux 684 D; SBS Styrolux 656 C,"Plastics Design Library, Permeability Properties of Plastics and Elastomers (scan, database_poly.pdf)",<Flags(allows_duplicate_labels=True)>
+*CC(*)C(=O)OCC1CC2CC1C1CCC(COC(=O)CC)C21,1.0,,,,,,,37.8,100.0,0.45212,papers/patents (web),use,low,1,TCDMDA (SR833S) UV-cured,"RadTech 2012, Oliver/Babcock (Sartomer), Influences on barrier performance of UV/EB cured polymers",17.8 g.mil/m2.day; crosslinked network written as a linear acrylate unit
+*CC(*)C(=O)OCC(O)COc1ccc(cc1)C(C)(C)c1ccc(cc1)OCC(O)COC(=O)CC,1.0,,,,,,,38.0,100.0,0.97,papers/patents (web),use,low,1,"Epoxy acrylate EXS74-16, 100 um","US 8399270 (patent), Example","RH not stated (MOCON, 100 assumed); oligomer structure assumed BPA epoxy diacrylate"
+*CC*,0.7,*CC(*)OC(C)=O,0.3,,,,,40.0,90.0,37.8,papers/patents (web),use,low,1,EVA sheet 0.6 mm (PV),"US 6818819 (patent), Table 1","JIS Z0208 (40 C/90 %); VA content not stated, 30 wt% assumed"
+*OCCOC(=O)c1ccc(cc1)C(=O)*,1.0,,,,,,,40.0,90.0,0.63,papers/patents (web),use,high,1,PET film 50 um,"US 6818819 (patent), Table 1",JIS Z0208 (40 C/90 %)
+*CC(*)F,1.0,,,,,,,40.0,90.0,0.75,papers/patents (web),use,high,1,PVF film 50 um,"US 6818819 (patent), Table 1",JIS Z0208 (40 C/90 %)
+*CC*,1.0,,,,,,,40.0,90.0,0.9,papers/patents (web),use,high,1,LDPE film 50 um,"US 10815039 (patent), Examples 2-3",
+*CC*,1.0,,,,,,,40.0,90.0,0.8999999999999999,papers/patents (web),use,high,1,LDPE film 30 um,"US 10815039 (patent), Examples 2-3",
+*O[Si](*)(C)C,1.0,,,,,,,22.0,100.0,69.0,papers/patents (web),use,medium,1,"PDMS 300 um (gravimetric, film in water)","US 12420104 (patent), Example 4",room temperature assumed 22 C; liquid-water contact
+*O[Si](*)(C)C,1.0,,,,,,,22.0,100.0,78.0,papers/patents (web),use,low,1,"Ecoflex 300 um (gravimetric, film in water)","US 12420104 (patent), Example 4",platinum silicone; room temperature assumed 22 C

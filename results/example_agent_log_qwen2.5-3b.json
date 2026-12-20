@@ -1,0 +1,217 @@
+{
+ "question": "I need a moisture barrier for perovskite solar cells tested at 85 C and 85% RH (damp heat). Which polymers look best, how reliable are the predictions, and which three should I test first?",
+ "provider": "ollama",
+ "model": "qwen2.5:3b",
+ "seconds": 261.8,
+ "steps": [
+  {
+   "tool": "rank_polymers",
+   "input": {
+    "relative_humidity": 85,
+    "temperature_C": 85
+   },
+   "output": {
+    "conditions": {
+     "T_C": 85,
+     "RH_percent": 85
+    },
+    "top_ranked_best_barrier_first": [
+     {
+      "name": "ECTFE",
+      "description": "ethylene-chlorotrifluoroethylene (Halar)",
+      "predicted_WVTR_g_mm_per_m2_day": 0.0228,
+      "uncertainty_log10_SD": 0.165,
+      "applicability": "inside training domain",
+      "n_measurements_in_database": 16,
+      "likely_range": [
+       0.0107,
+       0.0488
+      ]
+     },
+     {
+      "name": "PCTFE",
+      "description": "polychlorotrifluoroethylene (Aclar)",
+      "predicted_WVTR_g_mm_per_m2_day": 0.0298,
+      "uncertainty_log10_SD": 0.204,
+      "applicability": "inside training domain",
+      "n_measurements_in_database": 16,
+      "likely_range": [
+       0.0116,
+       0.0762
+      ]
+     },
+     {
+      "name": "PTFE",
+      "description": "polytetrafluoroethylene",
+      "predicted_WVTR_g_mm_per_m2_day": 0.715,
+      "uncertainty_log10_SD": 0.114,
+      "applicability": "inside training domain",
+      "n_measurements_in_database": 51,
+      "likely_range": [
+       0.423,
+       1.21
+      ]
+     },
+     {
+      "name": "PVDC",
+      "description": "polyvinylidene chloride copolymer (Saran type)",
+      "predicted_WVTR_g_mm_per_m2_day": 0.72,
+      "uncertainty_log10_SD": 0.27,
+      "applicability": "inside training domain",
+      "n_measurements_in_database": 18,
+      "likely_range": [
+       0.207,
+       2.49
+      ]
+     },
+     {
+      "name": "COC",
+      "description": "cyclic olefin copolymer (ethylene-norbornene)",
+      "predicted_WVTR_g_mm_per_m2_day": 0.99,
+      "uncertainty_log10_SD": 0.18,
+      "applicability": "inside training domain",
+      "n_measurements_in_database": 1,
+      "likely_range": [
+       0.433,
+       2.27
+      ]
+     },
+     {
+      "name": "PVF",
+      "description": "polyvinyl fluoride (Tedlar)",
+      "predicted_WVTR_g_mm_per_m2_day": 1.9,
+      "uncertainty_log10_SD": 0.461,
+      "applicability": "inside training domain",
+      "n_measurements_in_database": 2,
+      "likely_range": [
+       0.227,
+       15.8
+      ]
+     },
+     {
+      "name": "PVOH",
+      "description": "polyvinyl alcohol",
+      "predicted_WVTR_g_mm_per_m2_day": 2.14,
+      "uncertainty_log10_SD": 0.889,
+      "applicability": "inside training domain",
+      "n_measurements_in_database": 26,
+      "likely_range": [
+       0.0356,
+       128.0
+      ]
+     },
+     {
+      "name": "PET",
+      "description": "poly(ethylene terephthalate)",
+      "predicted_WVTR_g_mm_per_m2_day": 2.48,
+      "uncertainty_log10_SD": 0.193,
+      "applicability": "inside training domain",
+      "n_measurements_in_database": 4,
+      "likely_range": [
+       1.02,
+       6.03
+      ]
+     },
+     {
+      "name": "PP",
+      "description": "polypropylene",
+      "predicted_WVTR_g_mm_per_m2_day": 2.66,
+      "uncertainty_log10_SD": 0.211,
+      "applicability": "inside training domain",
+      "n_measurements_in_database": 22,
+      "likely_range": [
+       1.0,
+       7.01
+      ]
+     },
+     {
+      "name": "PVC",
+      "description": "polyvinyl chloride",
+      "predicted_WVTR_g_mm_per_m2_day": 3.47,
+      "uncertainty_log10_SD": 0.309,
+      "applicability": "inside training domain",
+      "n_measurements_in_database": 4,
+      "likely_range": [
+       0.836,
+       14.4
+      ]
+     }
+    ],
+    "n_ranked": 30,
+    "suggested_first_tests": [
+     {
+      "name": "ECTFE",
+      "predicted_WVTR_g_mm_per_m2_day": 0.0228,
+      "likely_range": [
+       0.0107,
+       0.0488
+      ],
+      "closest_measurement": {
+       "WVTR_g_mm_per_m2_day": 0.012,
+       "at_T_C": 80.0,
+       "at_RH_percent": 100.0,
+       "match": "same polymer"
+      },
+      "why": "among the three lowest predicted WVTR"
+     },
+     {
+      "name": "PCTFE",
+      "predicted_WVTR_g_mm_per_m2_day": 0.0298,
+      "likely_range": [
+       0.0116,
+       0.0762
+      ],
+      "closest_measurement": {
+       "WVTR_g_mm_per_m2_day": 0.0075,
+       "at_T_C": 38.0,
+       "at_RH_percent": 90.0,
+       "match": "same polymer"
+      },
+      "why": "among the three lowest predicted WVTR"
+     },
+     {
+      "name": "PVDC",
+      "predicted_WVTR_g_mm_per_m2_day": 0.72,
+      "likely_range": [
+       0.207,
+       2.49
+      ],
+      "closest_measurement": {
+       "WVTR_g_mm_per_m2_day": 0.476,
+       "at_T_C": 38.0,
+       "at_RH_percent": 90.0,
+       "match": "same polymer"
+      },
+      "why": "chosen instead of PTFE: predicted about the same as PTFE (0.72 vs 0.715) but less certain, so it has more chance of turning out better, and its test teaches the model more"
+     }
+    ],
+    "reliability": {
+     "typical_error": "about a factor of 3 for polymer families in the data, about a factor of 4 for new chemistries (grouped cross-validation, see README)",
+     "very_uncertain_predictions": [
+      "PVF",
+      "PVOH"
+     ],
+     "why_not_in_first_tests": "very uncertain predictions (SD > 0.4 log10) are left out of the first tests",
+     "outside_or_near_training_domain": [
+      "PIB"
+     ],
+     "known_issue": "Polyisobutylene/butyl rubber is known experimentally to be an excellent barrier but is predicted as mediocre; source data for it disagree strongly.",
+     "caution": "Most data are below 40 C; 85 C predictions extrapolate the temperature trend.",
+     "verdict": "Use the ranking to choose what to test; the predicted values are screening estimates, not reliable numbers.",
+     "one_line_warnings": "WARNINGS: these are screening estimates, not reliable values; typical error about 3x (4x for new chemistries); very uncertain: PVF, PVOH; most data are below 40 C, so this is an extrapolation; PIB/butyl rubber is predicted too high (known model weakness)."
+    },
+    "summary_for_answer": "At 85 C / 85% RH the lowest predicted WVTR (g mm/m2/day) is for ECTFE (0.0228), PCTFE (0.0298), PTFE (0.715), PVDC (0.72), COC (0.99). Test first: ECTFE (among the three lowest predicted WVTR); PCTFE (among the three lowest predicted WVTR); PVDC (chosen instead of PTFE: predicted about the same as PTFE (0.72 vs 0.715) but less certain, so it has more chance of turning out better, and its test teaches the model more). WARNINGS: these are screening estimates, not reliable values; typical error about 3x (4x for new chemistries); very uncertain: PVF, PVOH; most data are below 40 C, so this is an extrapolation; PIB/butyl rubber is predicted too high (known model weakness).",
+    "note": "Lower WVTR = better moisture barrier."
+   }
+  }
+ ],
+ "answer": "The best polymers for your moisture barrier at 85\u00b0C and 85% RH, based on the model's predictions, are:\n\n1. **ECTFE** (ethylene-chlorotrifluoroethylene, Halar) with a predicted WVTR of 0.0228 g mm/m2/day.\n2. **PCTFE** (polychlorotrifluoroethylene, Aclar) with a predicted WVTR of 0.0298 g mm/m2/day.\n3. **PVDC** (polyvinylidene chloride copolymer, Saran type) with a predicted WVTR of 0.72 g mm/m2/day.\n\nThese predictions are screening estimates and may have typical errors of about a factor of 3 for polymer families in the data, about a factor of 4 for new chemistries. Very uncertain predictions (SD > 0.4 log10) are left out of the first tests. The model has known issues with Polyisobutylene/butyl rubber, which is predicted too high (known model weakness).\n\nThe reliability summary includes warnings about the typical error, very uncertain predictions, and the extrapolation from data below 40\u00b0C. \n\nFor the next tests, I suggest focusing on the following polymers:\n- **ECTFE** (among the three lowest predicted WVTR)\n- **PCTFE** (among the three lowest predicted WVTR)\n- **PVDC** (chosen instead of PTFE: predicted about the same as PTFE (0.72 vs 0.715) but less certain, so it has more chance of turning out better, and its test teaches the model more)\n\nThese tests will help refine the model's predictions and provide more reliable data for your perovskite solar cells.",
+ "verified_summary": "At 85 C / 85% RH the lowest predicted WVTR (g mm/m2/day) is for ECTFE (0.0228), PCTFE (0.0298), PTFE (0.715), PVDC (0.72), COC (0.99). Test first: ECTFE (among the three lowest predicted WVTR); PCTFE (among the three lowest predicted WVTR); PVDC (chosen instead of PTFE: predicted about the same as PTFE (0.72 vs 0.715) but less certain, so it has more chance of turning out better, and its test teaches the model more). WARNINGS: these are screening estimates, not reliable values; typical error about 3x (4x for new chemistries); very uncertain: PVF, PVOH; most data are below 40 C, so this is an extrapolation; PIB/butyl rubber is predicted too high (known model weakness).",
+ "check": {
+  "first_answer": "The best polymers for your moisture barrier at 85\u00b0C and 85% RH, based on the model's predictions, are:\n\n1. **ECTFE** (ethylene-chlorotrifluoroethylene, Halar) with a predicted WVTR of 0.0228 g mm/m2/day.\n2. **PCTFE** (polychlorotrifluoroethylene, Aclar) with a predicted WVTR of 0.0298 g mm/m2/day.\n3. **PVDC** (polyvinylidene chloride copolymer, Saran type) with a predicted WVTR of 0.72 g mm/m2/day.\n\nThese predictions are screening estimates and may have typical errors of about a factor of 3 for polymer families in the data, about a factor of 4 for new chemistries. Very uncertain predictions (SD > 0.4 log10) are left out of the first tests. The model has known issues with Polyisobutylene/butyl rubber, which is predicted too high (known model weakness).\n\nThe reliability summary includes warnings about the typical error, very uncertain predictions, and the extrapolation from data below 40\u00b0C. \n\nFor the next tests, I suggest focusing on the following polymers:\n- **ECTFE** (among the three lowest predicted WVTR)\n- **PCTFE** (among the three lowest predicted WVTR)\n- **PVDC** (chosen instead of PTFE: predicted about the same as PTFE (0.72 vs 0.715) but less certain, so it has more chance of turning out better, and its test teaches the model more)\n\nThese tests will help refine the model's predictions and provide more reliable data for your perovskite solar cells.",
+  "first_unverified_numbers": [],
+  "first_style_problems": [],
+  "unverified_numbers": [],
+  "style_problems": []
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "n_rows": 463,
+  "n_formulations": 264,
+  "n_families": 86,
+  "cv_by_formulation": {
+    "R2_mean": 0.704,
+    "R2_sd": 0.002,
+    "MAE_log10_mean": 0.426
+  },
+  "cv_by_family": {
+    "R2_mean": 0.444,
+    "R2_sd": 0.031,
+    "MAE_log10_mean": 0.596
+  },
+  "closed_loop_random": {
+    "median_experiments_to_top5pct": 8.5,
+    "mean_best_log10_after_30": -1.882
+  },
+  "closed_loop_greedy": {
+    "median_experiments_to_top5pct": 5.0,
+    "mean_best_log10_after_30": -2.122
+  },
+  "closed_loop_lcb": {
+    "median_experiments_to_top5pct": 11.0,
+    "mean_best_log10_after_30": -2.235
+  },
+  "closed_loop_cards": 125,
+  "closed_loop_best_possible_log10": -2.523,
+  "family_cv_ensemble_R2": 0.388
+}
